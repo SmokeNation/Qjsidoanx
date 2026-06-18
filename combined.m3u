@@ -1,0 +1,30 @@
+#EXTM3U
+
+# Playlist Sources
+
+#EXTINF:-1 group-title="Source Playlists",FiFa
+https://raw.githubusercontent.com/farhad04/LiveTv-m3u/refs/heads/main/fifa.m3u
+
+#EXTINF:-1 group-title="Source Playlists",KB Live TV 121
+https://raw.githubusercontent.com/farhad04/LiveTv-m3u/refs/heads/main/KB%20Live%20Tv%20121%20Channel%20v1.2.m3u
+
+#EXTINF:-1 group-title="Source Playlists",Akash Live
+https://raw.githubusercontent.com/srhady/Hady/refs/heads/main/akash_live.m3u
+
+#EXTINF:-1 group-title="Source Playlists",TV1
+https://raw.githubusercontent.com/farhad04/AynaOtt/refs/heads/main/Tv1.m3u
+
+#EXTINF:-1 group-title="Source Playlists",Toffee
+https://raw.githubusercontent.com/farhad04/LiveTv-m3u/refs/heads/main/Toffee.m3u
+
+#EXTINF:-1 group-title="Source Playlists",Ayna OTT
+https://raw.githubusercontent.com/farhad04/LiveTv-m3u/refs/heads/main/Aynaott.m3u
+
+#EXTINF:-1 group-title="Source Playlists",Stable TV
+https://raw.githubusercontent.com/farhad04/LiveTv-m3u/refs/heads/main/stable2.m3u
+
+#EXTINF:-1 group-title="Source Playlists",BDIX
+https://raw.githubusercontent.com/farhad04/AynaOtt/refs/heads/main/Bdix.m3u
+
+#EXTINF:-1 group-title="Source Playlists",Sports Event
+https://raw.githubusercontent.com/srhady/crichd-speical-live-event/refs/heads/main/playlist.m3u
